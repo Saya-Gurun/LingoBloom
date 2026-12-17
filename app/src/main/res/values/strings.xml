@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">LingoBloom</string>
+    <string name="nav_learn">Belajar</string>
+    <string name="nav_stories">Cerita</string>
+    <string name="nav_flashcards">Ulasan</string>
+    <string name="nav_league">Liga</string>
+    <string name="nav_profile">Profil</string>
+    <string name="hero_subtitle">Belajar bahasa bertahap, ringan di mata</string>
+    <string name="unlock_with_ad">Buka via Iklan</string>
+    <string name="watch_ad_cta">Tonton Iklan untuk Membuka</string>
+    <string name="export_json">Ekspor Aktivitas (JSON)</string>
+    <string name="restore_json">Restore dari JSON</string>
+    <string name="username_label">Username</string>
+
+    <!-- ID Aplikasi & Unit Iklan Google AdMob -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-7301916924834984~3424142517</string>
+    <string name="admob_app_open_unit_id" translatable="false">ca-app-pub-7301916924834984/8521390670</string>
+    <string name="admob_interstitial_unit_id" translatable="false">ca-app-pub-7301916924834984/4697308699</string>
+    <string name="admob_rewarded_unit_id" translatable="false">ca-app-pub-7301916924834984/8402291971</string>
+</resources>

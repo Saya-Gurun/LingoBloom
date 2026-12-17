@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="lingobloom_storage_maintenance.xml" />
+    <exclude domain="file" path="admob" />
+    <exclude domain="file" path="gms_ads" />
+    <exclude domain="file" path="webview_cache" />
+</full-backup-content>

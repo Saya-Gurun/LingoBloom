@@ -1,0 +1,6 @@
+{
+  "name": "LingoBloom",
+  "description": "Aplikasi belajar bahasa interaktif dengan pelajaran terstruktur, flashcard visual, tutor AI, dan sistem buka pelajaran via iklan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
